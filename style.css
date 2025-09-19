@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card{
+    width: 1501px;
+    height: 2127px;
+    background-image: url(img/ima.png);
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+
+header{
+    width: 1501px;
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 60px;
+}
+
+.header-1 ul, .header-3 ul{
+    display: flex;
+    gap: 20px;
+}
+
+.header-1 a, .header-3 a{
+    color: #fff;
+
+}
+
+.header-2{
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+}
+
+.header{
+    width: 1380px;
+    height: 422.796875px;
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: center; */
+    margin-left: 60px;
+    margin-top: 40px;
+}
+
+.header h1{
+    font-size: 80px;
+    color: #fff;
+}
+
+.header-img{
+    width: 440.765625px;
+    height: 422.796875px;
+    margin-left: 200px;
+}
+
+.header-img p{
+    font-size: 30px;
+    color: #9e9e9e;
+}
+
+
+.img{
+    width: 173px;
+    height: 173px;
+    border-radius: 50%;
+    background-color: blue;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px
+}
+
+.nav{
+    width: 1380px;
+    height: 235.09375px;
+    display: flex;
+    margin-left: 70px;
+    margin-top: 120px;
+    /* border: 1px solid; */
+    color: #fff;
+}
+
+.nav-img-g{
+    display: flex;
+    gap: 55px;
+    margin-left: 250px;
+}
+
+
+.nav-imgm{
+    width: 315px;
+    height: 235px;
+    display: flex;
+    background-color: #00000042;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.foter{
+    height: 853px;
+    background-image: url(img/IMAGE\ \(22\).png);
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+
+
+.foter-text{
+    width: 1501px;
+    height: 248.953125px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 50px;
+    padding: 0px 30px;
+}
+
+footer{
+    width: 1380px;
+    height: 487.59375px;
+    /* border: 1px solid; */
+    margin-left: 70px;
+    margin-top: 115px;
+}
